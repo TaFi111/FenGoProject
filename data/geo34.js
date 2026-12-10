@@ -1,0 +1,41 @@
+export const GEO_34_COLLECTIONS = [
+  // --- MIỀN BẮC ---
+  { id: "hanoi", name: "Hà Nội", region: "Miền Bắc", landmark: "Hồ Gươm / Văn Miếu / Ba Vì", keywords: ["hồ gươm", "tháp rùa", "văn miếu", "lăng bác", "ba vì", "cầu long biên", "hà nội"], xp: 60 },
+  { id: "haiphong", name: "Hải Phòng", region: "Miền Bắc", landmark: "Cảng Hải Phòng / Đồ Sơn / Cát Bà", keywords: ["cảng hải phòng", "đồ sơn", "cát bà", "bạch long vĩ", "nhà hát lớn hải phòng", "hải phòng"], xp: 60 },
+  { id: "quangninh", name: "Quảng Ninh", region: "Miền Bắc", landmark: "Vịnh Hạ Long / Yên Tử / Cô Tô", keywords: ["vịnh hạ long", "hạ long", "hòn trống mái", "yên tử", "cô tô", "bãi cháy", "quảng ninh"], xp: 65 },
+  { id: "caobang", name: "Cao Bằng", region: "Miền Bắc", landmark: "Thác Bản Giốc / Pác Bó", keywords: ["thác bản giốc", "pác bó", "suối lê nin", "núi các mác", "cao bằng"], xp: 75 },
+  { id: "langson", name: "Lạng Sơn", region: "Miền Bắc", landmark: "Ải Chi Lăng / Đỉnh Mẫu Sơn", keywords: ["ải chi lăng", "mẫu sơn", "nàng tô thị", "lạng sơn"], xp: 65 },
+  { id: "tuyenquang", name: "Tuyên Quang", region: "Miền Bắc", landmark: "Tân Trào / Hồ Na Hang", keywords: ["tân trào", "cây đa tân trào", "na hang", "thác mơ", "tuyên quang"], xp: 65 },
+  { id: "thainguyen", name: "Thái Nguyên", region: "Miền Bắc", landmark: "Hồ Núi Cốc / Đồi chè", keywords: ["hồ núi cốc", "đồi chè", "atk định hóa", "thái nguyên"], xp: 60 },
+  { id: "phutho", name: "Phú Thọ", region: "Miền Bắc", landmark: "Đền Hùng / Đầm Ao Châu", keywords: ["đền hùng", "nghĩa lĩnh", "ao châu", "thanh thủy", "phú thọ"], xp: 60 },
+  { id: "bacninh", name: "Bắc Ninh", region: "Miền Bắc", landmark: "Đền Đô / Chùa Dâu", keywords: ["đền đô", "chùa dâu", "chùa bút tháp", "bắc ninh"], xp: 60 },
+  { id: "hungyen", name: "Hưng Yên", region: "Miền Bắc", landmark: "Phố Hiến / Đền Mẫu", keywords: ["phố hiến", "đền mẫu hưng yên", "chùa chuông", "hưng yên"], xp: 60 },
+  { id: "ninhbinh", name: "Ninh Bình", region: "Miền Bắc", landmark: "Tràng An / Tam Cốc / Hoa Lư", keywords: ["tràng an", "tam cốc", "bích động", "hang múa", "hoa lư", "bái đính", "ninh bình"], xp: 65 },
+  { id: "laocai", name: "Lào Cai", region: "Miền Bắc", landmark: "Đỉnh Fansipan / Sa Pa / Ô Quy Hồ", keywords: ["fansipan", "sa pa", "sapa", "ô quy hồ", "cầu mây", "bản cát cát", "lào cai"], xp: 70 },
+  { id: "dienbien", name: "Điện Biên", region: "Miền Bắc", landmark: "Đồi A1 / Mường Phăng / Pá Khoang", keywords: ["đồi a1", "mường thanh", "mường phăng", "pá khoang", "điện biên"], xp: 75 },
+  { id: "laichau", name: "Lai Châu", region: "Miền Bắc", landmark: "Pu Ta Leng / Cầu kính Rồng Mây", keywords: ["pu ta leng", "rồng mây", "sin suối hồ", "lai châu"], xp: 75 },
+  { id: "sonla", name: "Sơn La", region: "Miền Bắc", landmark: "Cao nguyên Mộc Châu / Thủy điện Sơn La", keywords: ["mộc châu", "thác dải yếm", "thủy điện sơn la", "sơn la"], xp: 70 },
+
+  // --- MIỀN TRUNG & TÂY NGUYÊN ---
+  { id: "thanhhoa", name: "Thanh Hóa", region: "Miền Trung", landmark: "Cầu Hàm Rồng / Thành nhà Hồ / Sầm Sơn", keywords: ["cầu hàm rồng", "thành nhà hồ", "sầm sơn", "pù luông", "thanh hóa"], xp: 60 },
+  { id: "nghean", name: "Nghệ An", region: "Miền Trung", landmark: "Làng Sen / Biển Cửa Lò / Pu Mat", keywords: ["làng sen", "kim liên", "cửa lò", "pù mát", "nghệ an"], xp: 60 },
+  { id: "hatinh", name: "Hà Tĩnh", region: "Miền Trung", landmark: "Ngã ba Đồng Lộc / Biển Thiên Cầm / Kẻ Gỗ", keywords: ["ngã ba đồng lộc", "thiên cầm", "hồ kẻ gỗ", "hà tĩnh"], xp: 60 },
+  { id: "quangtri", name: "Quảng Trị", region: "Miền Trung", landmark: "Động Phong Nha / Thành cổ / Cầu Hiền Lương", keywords: ["phong nha", "kẻ bàng", "sơn đoòng", "quảng bình quan", "nhật lệ", "thành cổ quảng trị", "cầu hiền lương", "vĩnh mốc", "quảng trị"], xp: 65 },
+  { id: "hue", name: "TP. Huế", region: "Miền Trung", landmark: "Đại Nội / Chùa Thiên Mụ / Cầu Trường Tiền", keywords: ["đại nội", "kinh thành huế", "chùa thiên mụ", "cầu trường tiền", "sông hương", "lăng tẩm", "huế"], xp: 65 },
+  { id: "danang", name: "TP. Đà Nẵng", region: "Miền Trung", landmark: "Cầu Rồng / Cầu Vàng / Phố cổ Hội An", keywords: ["cầu rồng", "cầu vàng", "bà nà", "sơn trà", "mỹ khê", "ngũ hành sơn", "hội an", "chùa cầu", "mỹ sơn", "đà nẵng"], xp: 65 },
+  { id: "quangngai", name: "Quảng Ngãi", region: "Miền Trung", landmark: "Đảo Lý Sơn / Cổng Tò Vò / Eo Gió", keywords: ["lý sơn", "cổng tò vò", "eo gió", "kỳ co", "tháp đôi", "quảng ngãi"], xp: 65 },
+  { id: "khanhhoa", name: "Khánh Hòa", region: "Miền Trung", landmark: "Tháp Bà Ponagar / Gành Đá Đĩa / Vịnh Nha Trang", keywords: ["ponagar", "nha trang", "hòn chồng", "gành đá đĩa", "nghinh phong", "bãi xép", "khánh hòa"], xp: 65 },
+  { id: "lamdong", name: "Lâm Đồng", region: "Tây Nguyên", landmark: "Hồ Xuân Hương / Mũi Né / Tà Đùng", keywords: ["đà lạt", "hồ xuân hương", "quảng trường lâm viên", "mũi né", "đồi cát bay", "kê gà", "tà đùng", "lâm đồng"], xp: 65 },
+  { id: "daklak", name: "Đắk Lắk", region: "Tây Nguyên", landmark: "Hồ Lắk / Thác Dray Nur / Biển Hồ", keywords: ["buôn ma thuột", "hồ lắk", "dray nur", "biển hồ", "pleiku", "đắk lắk"], xp: 70 },
+  { id: "gialai", name: "Gia Lai", region: "Tây Nguyên", landmark: "Măng Đen / Nhà thờ Gỗ / Kon Klor", keywords: ["măng đen", "nhà thờ gỗ kon tum", "cầu treo kon klor", "gia lai"], xp: 70 },
+
+  // --- MIỀN NAM ---
+  { id: "hcm", name: "TP. Hồ Chí Minh", region: "Miền Nam", landmark: "Chợ Bến Thành / Dinh Độc Lập / Địa đạo Củ Chi", keywords: ["chợ bến thành", "dinh độc lập", "nhà thờ đức bà", "bưu điện thành phố", "landmark 81", "củ chi", "chùa bà thiên hậu", "hồ chí minh"], xp: 60 },
+  { id: "dongnai", name: "Đồng Nai", region: "Miền Nam", landmark: "Vườn quốc gia Cát Tiên / Núi Chứa Chan", keywords: ["cát tiên", "núi chứa chan", "bửu long", "đồng nai"], xp: 60 },
+  { id: "tayninh", name: "Tây Ninh", region: "Miền Nam", landmark: "Núi Bà Đen / Tòa Thánh / Làng nổi Tân Lập", keywords: ["núi bà đen", "tòa thánh tây ninh", "tân lập", "tây ninh"], xp: 65 },
+  { id: "dongthap", name: "Đồng Tháp", region: "Miền Nam", landmark: "Làng hoa Sa Đéc / Tràm Chim / Cái Bè", keywords: ["sa đéc", "tràm chim", "tháp mười", "cái bè", "đồng tháp"], xp: 65 },
+  { id: "vinhlong", name: "Vĩnh Long", region: "Miền Nam", landmark: "Cầu Mỹ Thuận / Rừng dừa / Ao Bà Om", keywords: ["cầu mỹ thuận", "rừng dừa", "cồn phụng", "ao bà om", "chùa ấng", "vĩnh long"], xp: 60 },
+  { id: "angiang", name: "An Giang", region: "Miền Nam", landmark: "Rừng tràm Trà Sư / Núi Sam / Phú Quốc", keywords: ["trà sư", "núi sam", "miếu bà chúa xứ", "phú quốc", "hòn thơm", "rạch giá", "hà tiên", "an giang"], xp: 65 },
+  { id: "cantho", name: "TP. Cần Thơ", region: "Miền Nam", landmark: "Chợ nổi Cái Răng / Bến Ninh Kiều / Ngã Bảy", keywords: ["chợ nổi cái răng", "bến ninh kiều", "cầu cần thơ", "ngã bảy", "cần thơ"], xp: 65 },
+  { id: "camau", name: "Cà Mau", region: "Miền Nam", landmark: "Mũi Cà Mau / U Minh Hạ / Chùa Dơi", keywords: ["mũi cà mau", "đất mũi", "u minh hạ", "chùa dơi", "nhà công tử bạc liêu", "cà mau"], xp: 75 },
+];
