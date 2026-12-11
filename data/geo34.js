@@ -1,3 +1,33 @@
+export const GEO_BADGES = [
+  {
+    id: "badge_bronze",
+    level: 1,
+    target: 10,
+    icon: "🥉",
+    title: "Người Khởi Hành",
+    subtitle: "Khám phá 10/34 tỉnh thành",
+    color: "#d97706",
+  },
+  {
+    id: "badge_silver",
+    level: 2,
+    target: 22,
+    icon: "🥈",
+    title: "Lữ Khách Xuyên Việt",
+    subtitle: "Khám phá 22/34 tỉnh thành",
+    color: "#94a3b8",
+  },
+  {
+    id: "badge_gold",
+    level: 3,
+    target: 34,
+    icon: "🥇",
+    title: "Chinh Phục Việt Nam",
+    subtitle: "Hoàn thành 34/34 tỉnh thành",
+    color: "#eab308",
+  },
+];
+
 export const GEO_34_COLLECTIONS = [
   // --- MIỀN BẮC ---
   { id: "hanoi", name: "Hà Nội", region: "Miền Bắc", landmark: "Hồ Gươm / Văn Miếu / Ba Vì", keywords: ["hồ gươm", "tháp rùa", "văn miếu", "lăng bác", "ba vì", "cầu long biên", "hà nội"], xp: 60 },
