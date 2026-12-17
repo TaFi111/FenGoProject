@@ -28,10 +28,15 @@ async function callGeminiWithKey(apiKey, base64Image, userText, gpsInfo = null) 
     ${gpsContext}
 
     Nhiệm vụ:
-    1. Kiểm tra ảnh có khớp với mô tả không (chấp nhận từ địa phương, cách gọi gần nghĩa, góc chụp thực tế).
-    2. Đánh giá xem đây có phải địa điểm/cảnh quan/công trình đặc trưng của một tỉnh/thành phố tại Việt Nam không (category = "geo_signature").
-    3. Nếu nhận ra địa điểm đặc trưng của tỉnh/thành nào, ghi tên tỉnh/thành vào "detectedProvince" (nếu không rõ thì để "").
+    1. Kiểm tra ảnh có khớp với mô tả không (nới lỏng ngữ nghĩa: chấp nhận từ địa phương, tiếng lóng, cách gọi gần nghĩa như "bún bò" cho "bún bò Huế", "ghế cóc" cho "ghế nhựa cóc", góc chụp thực tế; chỉ từ chối nếu ảnh hoàn toàn sai lệch với mô tả).
+    2. Phân loại "category":
+       - "easy": vật thể đời thường (ghế nhựa, bàn inox, xe máy, ô tô, ly cà phê, biển số nhà, chó/mèo...).
+       - "street": văn hóa đường phố (xe kẹo kéo, xe bánh mì, xe nước mía, biển hiệu vẽ tay, gạch bông, nhà cổ, cây cổ thụ...).
+       - "food_signature": món ăn/đồ uống đặc sản vùng miền Việt Nam (phở, bún bò, mì quảng, cơm tấm, bánh xèo...).
+       - "geo_signature": cảnh quan/công trình/địa danh đặc trưng của một tỉnh/thành phố tại Việt Nam.
+    3. Nếu nhận ra địa điểm đặc trưng của một tỉnh/thành phố Việt Nam, set "isGeoSignature": true và ghi tên tỉnh/thành vào "detectedProvince" (nếu không rõ thì để "").
     4. Đánh giá độ chắc chắn về địa điểm: "high" | "medium" | "low".
+    5. Kiểm tra trong ảnh có xuất hiện biển số xe (xe máy/ô tô) rõ ràng không -> "hasLicensePlate": true/false.
 
     Trả về đúng định dạng JSON:
     {
@@ -41,6 +46,7 @@ async function callGeminiWithKey(apiKey, base64Image, userText, gpsInfo = null) 
       "isGeoSignature": true hoặc false,
       "detectedProvince": "Tên tỉnh/thành phố hoặc rỗng",
       "geoConfidence": "high | medium | low",
+      "hasLicensePlate": true hoặc false,
       "reason": "Giải thích ngắn gọn 1 câu bằng tiếng Việt"
     }
   `;
@@ -100,15 +106,19 @@ export async function verifyImageWithText(base64Image, userText, gpsInfo = null)
       if (ok) {
         const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
         const parsed = JSON.parse(rawText);
+        const isMatch = Boolean(parsed.isMatch);
         const result = {
-          isMatch: Boolean(parsed.isMatch),
+          isMatch,
           standardName: parsed.standardName || cleanText,
           category: parsed.category || "easy",
           isGeoSignature: Boolean(parsed.isGeoSignature),
           detectedProvince: parsed.detectedProvince || "",
           geoConfidence: parsed.geoConfidence || "low",
+          hasLicensePlate: Boolean(parsed.hasLicensePlate),
           status: "verified",
-          reason: parsed.reason || "Đã kiểm tra xong.",
+          reason: isMatch
+            ? parsed.reason || "Đã xác nhận thẻ hợp lệ!"
+            : `Ảnh chưa khớp với '${cleanText}' — thử chụp lại hoặc sửa mô tả nhé`,
         };
 
         if (result.isMatch) {
